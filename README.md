@@ -1,6 +1,6 @@
 # Lotus Retail Sales Dashboard
 
-![Lotus Retail Dashboard](<Lotus Retail Dataset/Png Pic/Screenshot 2026-11-27 160912.png>)
+![Lotus Retail Dashboard](<Lotus Retail Dataset/Png Pic/Screenshot 2026-11-27 064056.png>)
 
 An end-to-end Power BI project analysing retail sales performance from **2022 to 2024**. The dashboard combines sales, customer, employee, product, store and return data to support data-driven business decisions.
 
@@ -28,7 +28,7 @@ An end-to-end Power BI project analysing retail sales performance from **2022 to
 2. **Yearly Sales Analysis** — best/worst month, monthly and quarterly trends, payment methods and store performance
 3. **Customer & Return Analysis** — loyalty segments, return reasons and status, payment preferences and top sellers
 
-![Customer and Return Analysis](<Lotus Retail Dataset/Png Pic/Screenshot 2026-11-27 161050.png>)
+![Customer and Return Analysis](<Lotus Retail Dataset/Png Pic/Screenshot 2026-11-27 064153.png>)
 
 ## Data model
 
